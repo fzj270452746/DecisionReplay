@@ -1,0 +1,6 @@
+framework module Pods_DecisionReplay {
+  umbrella header "Pods-DecisionReplay-umbrella.h"
+
+  export *
+  module * { export * }
+}
